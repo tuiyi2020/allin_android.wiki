@@ -1,1 +1,1 @@
-allin_android说明文档
+#AllIn SDK 使用说明
