@@ -1,1 +1,1 @@
-Welcome to the allin_android wiki!
+allin_android说明文档
