@@ -1,5 +1,5 @@
-### 1.配置maven仓库
-在`project`的`build.gradle` 添加
+## 1.配置maven仓库
+### 在`project`的`build.gradle` 添加
 ```gradle
 repositories {
 
@@ -7,8 +7,8 @@ repositories {
 
              }
 ```
-### 2.配置项目依赖
-在`app`的`build.gradle`添加依赖
+## 2.配置项目依赖
+### 在`app`的`build.gradle`添加依赖
 ```gralde
 dependencies {
     //allin核心库（必选）
