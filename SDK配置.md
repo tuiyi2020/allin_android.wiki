@@ -1,5 +1,5 @@
-### 配置项目AndroidManifest.xml 
-添加权限
+## 配置项目AndroidManifest.xml 
+### 添加权限
 ```xml
 <uses-permission android:name="com.asus.msa.SupplementaryDID.ACCESS" />
 <uses-permission android:name="freemme.permission.msa" />
@@ -11,14 +11,21 @@
 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 ```
-在application标签下添加
+### 在application标签下添加
 ```xml
 <application
     android:networkSecurityConfig="@xml/network_security_config"
     android:requestLegacyExternalStorage="true"
     android:usesCleartextTraffic="true">
 ```
-如果您选择中含有穿山甲平台请添加
+### 在res/xml目录下，新建一个xml文件network_security_config
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
+```
+### 如果您选择中含有穿山甲平台请添加
 ```xml
 <provider
       android:name="com.bytedance.sdk.openadsdk.TTFileProvider"
@@ -34,7 +41,7 @@
       android:authorities="${applicationId}.TTMultiProvider"
       android:exported="false" />
 ```
-在res/xml目录下，新建一个xml文件file_paths，在该文件中添加如下代码：
+### 在res/xml目录下，新建一个xml文件file_paths，在该文件中添加如下代码：
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <paths xmlns:android="http://schemas.android.com/apk/res/android">
