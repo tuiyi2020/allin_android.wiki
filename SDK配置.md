@@ -14,7 +14,7 @@
 集成穿山甲需要添加以下权限
 穿山甲将通过此权限在Android R系统上判定广告对应的应用是否在用户的app上安装，避免投放错误的广告
 ```xml
- <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+<uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
 ```
 ### 在application标签下添加
 ```xml
