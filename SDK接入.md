@@ -12,7 +12,7 @@ repositories {
 ```gralde
 dependencies {
     //allin核心库（必选）
-    implementation 'com.tuiyi.sdk:allin:2.0.2'
+    implementation 'com.tuiyi.sdk:allin:2.0.3'
     //oaid（建议选择可能会影响广告计费，自集成oaid不选）对应版本：oaid_sdk_1.0.23
     implementation 'com.tuiyi.lib:oaid:1.0.1'
     //推易sdk（根据注册情况可选）
