@@ -1,5 +1,6 @@
 # 欢迎使用Allin，本指南将协助您快速集成Allin SDK，通过广告变现。
-![](https://tvax1.sinaimg.cn/large/b623a0bdly1gn0w2wfyq4j21gi0ougma.jpg)
+
+详细截图信息请点击https://www.yuque.com/yzslnr/crgo8l查看
 
 ## 一、接入流程
 ### 1.获取AllinSDK平台账号
