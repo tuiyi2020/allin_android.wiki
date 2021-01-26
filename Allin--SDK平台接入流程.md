@@ -1,5 +1,5 @@
 # 欢迎使用Allin，本指南将协助您快速集成Allin SDK，通过广告变现。
-
+![](http://cdn.adxvip.com/cdn/0a2a0b758f05be120600917ded91a3661611625733130.jpg)
 ## 一、接入流程
 ### 1.获取AllinSDK平台账号
 ### 2.添加应用
