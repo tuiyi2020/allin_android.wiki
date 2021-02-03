@@ -21,6 +21,7 @@
 <application
     android:networkSecurityConfig="@xml/network_security_config"
     android:requestLegacyExternalStorage="true"
+    tools:replace="android:networkSecurityConfig" //爱奇艺需要添加
     android:usesCleartextTraffic="true">
 ```
 ### 在res/xml目录下，新建一个xml文件network_security_config
