@@ -24,5 +24,7 @@ dependencies {
     implementation 'com.tuiyi.lib:jd:1.0.0'
     //穿山甲sdk（根据注册情况可选）对应版本 3.4.1.2
     implementation 'com.tuiyi.lib:tt:1.0.0'
+    //爱奇艺adk（根据注册情况可选）对应版本 1.1.4
+    implementation 'com.tuiyi.lib:qy:1.0.0'
 }
 ```
