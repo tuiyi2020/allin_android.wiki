@@ -59,3 +59,15 @@
    <cache-path name="tt_internal_cache_download" path="Download" />
 </paths>
 ```
+### 添加混淆
+
+`minSdkVersion >= 15`
+`Sdk`不能再次混淆，否则可能会造成无法计费。  
+如需要混淆需要在`proguard-rules.pro`文件中加入
+```pro
+-keep class cn.imeiadx.jsdk.** {*;}
+-keep class cn.imeiadx.jsdk.**
+-keep class com.bun.miitmdid.core.** {*;}
+-keep class com.tuiyi.allin.** {*;}
+-keep class com.tuiyi.allin.**
+```
