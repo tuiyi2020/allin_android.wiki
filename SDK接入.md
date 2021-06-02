@@ -13,7 +13,7 @@ repositories {
 ```gralde
 dependencies {
     //allin核心库（必选）
-    implementation 'com.tuiyi.sdk:allin:2.0.4'
+    implementation 'com.tuiyi.sdk:allin:2.0.5'
     //推易广告sdk（必选）
     implementation 'com.tuiyi.sdk:jsdk:1.0.9'
 
