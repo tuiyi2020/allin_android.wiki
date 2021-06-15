@@ -15,7 +15,7 @@ dependencies {
     //allin核心库（必选）
     implementation 'com.tuiyi.sdk:allin:2.0.5'
     //推易广告sdk（必选）
-    implementation 'com.tuiyi.sdk:jsdk:1.0.9'
+    implementation 'com.tuiyi.sdk:jsdk:1.1.0'
 
     //oaid（建议选择可能会影响广告计费，自集成oaid不选）对应版本：oaid_sdk_1.0.23
     implementation 'com.tuiyi.lib:oaid:1.0.1'
